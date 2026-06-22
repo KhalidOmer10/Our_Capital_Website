@@ -1,0 +1,172 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    text-align: center;
+    margin: 0;
+    color: #1D3557;
+    font-family: "Playfair Display", serif;
+    text-shadow: -1px -1px whitesmoke;
+    
+}
+
+.city_image {
+    background-image: url("https://img1.wsimg.com/isteam/ip/e6f49db5-7526-4b81-942f-bddc4b11a03b/Khartoumdowntown-880x495.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 33vh;
+    color: #233e6a;
+    font-size: 12px;
+    padding-top: 50px;
+    
+    
+    
+}
+
+h1 {
+    margin-top: 0;
+    border: 2px solid #25220e;
+    border-radius: 8px;
+    background-color: #120c0b;
+    max-width: 250px;
+    border-width: clamp(2px, 0.6vw, 16px);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2px 1px;
+    padding-bottom: 10px;
+    text-shadow: 2px 4px white;
+    font-size: 26px;
+}
+
+h2 {
+    border: 2px solid #25220e;
+    border-radius: 8px;
+    background-color: #25220e;
+    max-width: 650px;
+    border-width: clamp(2px, 0.6vw, 16px);
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 8px;
+    text-shadow: 2px 4px white;
+    font-size: 21px;
+    
+    
+}
+
+.top_ativities {
+    width: 100%;
+    height: 33vh;
+    background-size: cover;
+    background-color: #e5e5e5;
+    padding-top: 10px;
+    
+}
+
+.disp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 10px;
+    max-width: 1000px;
+    min-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.imag {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+h3 {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.guide {
+    width: 100%;
+    height: 33vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: #0f63af;
+    width: 300px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    border-radius: 5px;
+    border: 1px solid #120c0b;
+    padding-left: 5px;
+    
+    
+}
+
+.guide_image {
+    width: 120px;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+    
+}
+
+.card_text {
+    padding-right: 5px;
+}
+
+h1:hover, h2:hover {
+  transform: scale(1.1);   /* enlarges slightly */
+  text-shadow: 0 0 8px #A8DADC, 0 0 12px #457B9D;
+  background: linear-gradient(90deg, #E63946, #457B9D);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: tomato;
+  border: none
+}
+
+h3:hover, h4:hover, p:hover {
+  transform: scale(1.1);   /* enlarges slightly */
+  text-shadow: 0 0 8px #A8DADC, 0 0 12px #ffffff;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: tomato;
+}
+
+.city_image:hover {
+  transform: scale(1.1);       /* enlarges slightly */
+  transition: transform 0.3s ease;
+}
+
+.guide_image:hover {
+  transform: scale(1.1);       /* enlarges slightly */
+  transition: transform 0.3s ease;
+  
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  animation: spin 2s linear infinite; /* starts spinning on hover */
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.imag:hover {
+  transform: scale(1.1);       /* enlarges slightly */
+  transition: transform 0.3s ease;
+}
+
